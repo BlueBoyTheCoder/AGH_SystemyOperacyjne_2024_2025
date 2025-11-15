@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Do not ignore directories
+!*/
+
+# Allow specific files
+!.gitignore
+!*.c
+!*.h
+!*.md
+!LICENSE
+!*.txt
+!*.jpg
+!*.pdf
+
